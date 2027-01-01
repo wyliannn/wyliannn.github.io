@@ -4,69 +4,79 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wythia</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%209%209%22%20shape-rendering%3D%22crispEdges%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%229%22%20height%3D%229%22%20fill%3D%22%233f8f5b%22/%3E%3Crect%20width%3D%229%22%20height%3D%22.5%22%20fill%3D%22%236fbf86%22/%3E%3Crect%20y%3D%228.5%22%20width%3D%229%22%20height%3D%22.5%22%20fill%3D%22%232a6440%22/%3E%3Crect%20x%3D%221.4%22%20y%3D%221.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%221.4%22%20y%3D%222.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%221.4%22%20y%3D%223.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%221.4%22%20y%3D%224.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%221.4%22%20y%3D%225.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%221.4%22%20y%3D%226.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%222.4%22%20y%3D%225.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%222.4%22%20y%3D%226.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%223.4%22%20y%3D%224.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%223.4%22%20y%3D%225.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%224.4%22%20y%3D%223.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%224.4%22%20y%3D%224.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%225.4%22%20y%3D%224.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%225.4%22%20y%3D%225.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%226.4%22%20y%3D%225.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%226.4%22%20y%3D%226.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%227.4%22%20y%3D%221.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%227.4%22%20y%3D%222.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%227.4%22%20y%3D%223.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%227.4%22%20y%3D%224.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%227.4%22%20y%3D%225.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%227.4%22%20y%3D%226.9%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%231d3b2a%22/%3E%3Crect%20x%3D%221%22%20y%3D%221.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%221%22%20y%3D%222.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%221%22%20y%3D%223.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%221%22%20y%3D%224.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%221%22%20y%3D%225.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%221%22%20y%3D%226.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%222%22%20y%3D%225.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%222%22%20y%3D%226.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%223%22%20y%3D%224.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%223%22%20y%3D%225.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%224%22%20y%3D%223.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%224%22%20y%3D%224.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%225%22%20y%3D%224.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%225%22%20y%3D%225.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%226%22%20y%3D%225.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%226%22%20y%3D%226.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%227%22%20y%3D%221.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%227%22%20y%3D%222.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%227%22%20y%3D%223.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%227%22%20y%3D%224.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%227%22%20y%3D%225.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%227%22%20y%3D%226.5%22%20width%3D%221.02%22%20height%3D%221.02%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:light;--bg:#dfe3e0;--box:#fff;--ink:#222;--soft:#5d655f;--line:#b9c0ba;--head:#26352c;--green:#2f7a49}
-@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#191d1a;--box:#232925;--ink:#e4e7e4;--soft:#a3ada6;--line:#3b443e;--head:#101612;--green:#3f8f5b}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.55 Verdana,Geneva,sans-serif}
-.w{max-width:860px;margin:0 auto;padding:0 10px}
-header{background:var(--head);color:#fff;border-bottom:4px solid var(--green)}
-header .w{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
-header b{font:bold 26px "Trebuchet MS",Tahoma,sans-serif}
-nav{margin-left:auto}
-nav a{color:#fff;margin-left:14px}
-main{display:grid;grid-template-columns:1fr 250px;gap:12px;padding-top:14px;align-items:start}
-section{background:var(--box);border:1px solid var(--line);padding:14px 16px;margin-bottom:12px}
-h1,h2{font-family:"Trebuchet MS",Tahoma,sans-serif;margin:0 0 8px}
-h1{font-size:22px} h2{font-size:16px;border-bottom:1px solid var(--line);padding-bottom:5px}
-p{margin:0 0 9px}
-label{display:block;margin-bottom:8px}
-input{display:block;width:100%;margin-top:2px;padding:5px;font:inherit;background:var(--box);color:var(--ink);border:1px solid var(--line)}
-button{font:bold 13px Verdana,sans-serif;background:var(--green);color:#fff;border:1px solid #1d4c2e;padding:6px 16px;cursor:pointer}
-:focus-visible{outline:2px solid #e0a100}
-a{color:var(--green)}
-dt{font-weight:bold} dd{margin:0 0 10px;color:var(--soft)}
-#not{margin:8px 0 0;color:var(--soft)}
-footer{color:var(--soft);font-size:11px;padding-top:4px;padding-bottom:20px}
-@media (max-width:620px){main{grid-template-columns:1fr} nav{display:none}}
+body{margin:0;min-height:100vh;font:14px/1.5 "Source Sans Pro",Arial,sans-serif;color:#222;background:linear-gradient(#5fb4ee 0 72%,#5a9e43 72% 80%,#47822f 80%)}
+[hidden]{display:none!important}
+.top{position:absolute;top:12px;right:14px}
+button{font:bold 14px Arial,sans-serif;background:#1fae55;color:#fff;border:0;border-radius:3px;padding:9px 18px;cursor:pointer}
+main{display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center;min-height:100vh;padding:60px 16px}
+h1{margin:0;color:#fff;font:900 64px "Arial Black",Arial,sans-serif;text-shadow:4px 4px 0 #26352c}
+.card{background:#fff;width:100%;max-width:320px;padding:20px;border-radius:3px;text-align:center}
+h2{margin:0 0 14px;font-weight:400}
+input{width:100%;padding:9px;margin-bottom:10px;border:1px solid #bbb;border-radius:3px;font:inherit}
+.card button{width:100%}
+small{display:block;margin-top:10px;color:#666}
+#msg{color:#b00020;margin:8px 0 0}
+svg{display:block;margin:0 auto 12px}
 </style>
 </head>
 <body>
-<header><div class="w"><svg width="40" height="40" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><rect width="9" height="9" fill="#3f8f5b"/><rect width="9" height=".5" fill="#6fbf86"/><rect y="8.5" width="9" height=".5" fill="#2a6440"/><rect x="1.4" y="1.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="1.4" y="2.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="1.4" y="3.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="1.4" y="4.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="1.4" y="5.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="1.4" y="6.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="2.4" y="5.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="2.4" y="6.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="3.4" y="4.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="3.4" y="5.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="4.4" y="3.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="4.4" y="4.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="5.4" y="4.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="5.4" y="5.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="6.4" y="5.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="6.4" y="6.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="7.4" y="1.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="7.4" y="2.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="7.4" y="3.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="7.4" y="4.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="7.4" y="5.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="7.4" y="6.9" width="1.02" height="1.02" fill="#1d3b2a"/><rect x="1" y="1.5" width="1.02" height="1.02" fill="#fff"/><rect x="1" y="2.5" width="1.02" height="1.02" fill="#fff"/><rect x="1" y="3.5" width="1.02" height="1.02" fill="#fff"/><rect x="1" y="4.5" width="1.02" height="1.02" fill="#fff"/><rect x="1" y="5.5" width="1.02" height="1.02" fill="#fff"/><rect x="1" y="6.5" width="1.02" height="1.02" fill="#fff"/><rect x="2" y="5.5" width="1.02" height="1.02" fill="#fff"/><rect x="2" y="6.5" width="1.02" height="1.02" fill="#fff"/><rect x="3" y="4.5" width="1.02" height="1.02" fill="#fff"/><rect x="3" y="5.5" width="1.02" height="1.02" fill="#fff"/><rect x="4" y="3.5" width="1.02" height="1.02" fill="#fff"/><rect x="4" y="4.5" width="1.02" height="1.02" fill="#fff"/><rect x="5" y="4.5" width="1.02" height="1.02" fill="#fff"/><rect x="5" y="5.5" width="1.02" height="1.02" fill="#fff"/><rect x="6" y="5.5" width="1.02" height="1.02" fill="#fff"/><rect x="6" y="6.5" width="1.02" height="1.02" fill="#fff"/><rect x="7" y="1.5" width="1.02" height="1.02" fill="#fff"/><rect x="7" y="2.5" width="1.02" height="1.02" fill="#fff"/><rect x="7" y="3.5" width="1.02" height="1.02" fill="#fff"/><rect x="7" y="4.5" width="1.02" height="1.02" fill="#fff"/><rect x="7" y="5.5" width="1.02" height="1.02" fill="#fff"/><rect x="7" y="6.5" width="1.02" height="1.02" fill="#fff"/></svg><b>Wythia</b>
-<nav><a href="#hakkinda">Hakkında</a><a href="#sss">Sorular</a><a href="#giris">Giriş</a></nav></div></header>
-<main class="w">
-<div>
-<section id="hakkinda">
-<h1>Eski günlerdeki gibi.</h1>
-<p>Wythia, eski Roblox dönemini özleyenler için hazırlanan bir revival. Sade bir site, köşeli karakterler ve arkadaşlarla takılmak.</p>
-<p>Site daha yapım aşamasında. Oyunlar henüz eklenmedi.</p>
-</section>
-<section id="sss">
-<h2>Sık sorulanlar</h2>
-<dl>
-<dt>Oyunlar ne zaman gelecek?</dt><dd>Henüz bir tarih yok. Hazır olunca burada duyurulacak.</dd>
-<dt>Hesap açabilir miyim?</dt><dd>Kayıtlar şu an kapalı.</dd>
-<dt>Wythia, Roblox’un resmi sitesi mi?</dt><dd>Hayır. Roblox Corporation ile hiçbir bağlantısı yoktur.</dd>
-</dl>
-</section>
-</div>
-<aside>
-<section id="giris">
-<h2>Giriş yap</h2>
-<form onsubmit="document.getElementById('not').textContent='Girişler henüz açık değil.';return false">
-<label>Kullanıcı adı<input autocomplete="off"></label>
-<label>Şifre<input type="password" autocomplete="off"></label>
-<button>Giriş yap</button>
-<p id="not" role="status"></p>
+<button class="top" id="swap">Giriş yap</button>
+<main>
+<h1>Wythia</h1>
+<form class="card" id="form" hidden>
+<h2 id="title">Kayıt ol, eğlenceye başla</h2>
+<input id="name" placeholder="Kullanıcı adı (gerçek adın olmasın)" aria-label="Kullanıcı adı" required>
+<input id="pw" type="password" placeholder="Şifre (en az 8 karakter)" aria-label="Şifre" required>
+<button id="go">Kayıt ol</button>
+<p id="msg" role="alert"></p>
+<small>Roblox şifreni burada kullanma. Wythia, Roblox ile bağlantılı değildir.</small>
 </form>
+<section class="card" id="home" hidden>
+<h2 id="hello"></h2>
+<svg width="150" height="190" viewBox="0 0 100 127" role="img" aria-label="Blok avatar">
+<g stroke="#1b241f" stroke-width="1">
+<path fill="#f2c94c" d="M34 12h32v28H34zM10 44h17v38H10zM73 44h17v38H73z"/>
+<path fill="#2f7a49" d="M29 44h42v38H29z"/>
+<path fill="#34495e" d="M29 84h20v38H29zM51 84h20v38H51z"/>
+<path fill="#d9534f" d="M31 6h38v11H31zM62 17h15v5H62z"/>
+</g>
+<path d="M42 24h4v6h-4zM55 24h4v6h-4zM43 34h15v2H43z" fill="#1b241f"/>
+</svg>
+<button id="out">Çıkış yap</button>
 </section>
-<section>
-<h2>Duyurular</h2>
-<p><b>1 Ocak 2027</b><br>Site açıldı. Herkese mutlu yıllar!</p>
-</section>
-</aside>
 </main>
-<footer class="w">© 2027 Wythia. Roblox, Roblox Corporation’ın markasıdır.</footer>
+<script>
+const $ = id => document.getElementById(id);
+let mode = 'signup';
+const api = (a, body) => fetch('/api/' + a, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {});
+async function load() {
+  const r = await api('me').catch(() => null);
+  const u = r && r.ok ? await r.json() : null;
+  $('home').hidden = !u; $('form').hidden = !!u; $('swap').hidden = !!u;
+  if (u) $('hello').textContent = 'Hoş geldin, ' + u.name;
+}
+$('swap').onclick = () => {
+  mode = mode === 'signup' ? 'login' : 'signup';
+  const s = mode === 'signup';
+  $('title').textContent = s ? 'Kayıt ol, eğlenceye başla' : 'Tekrar hoş geldin';
+  $('go').textContent = s ? 'Kayıt ol' : 'Giriş yap';
+  $('swap').textContent = s ? 'Giriş yap' : 'Kayıt ol';
+  $('msg').textContent = '';
+};
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  $('go').disabled = true;
+  try {
+    const r = await api(mode, {name:$('name').value, password:$('pw').value});
+    if (r.ok) { $('form').reset(); await load(); }
+    else $('msg').textContent = (await r.json()).error;
+  } catch { $('msg').textContent = 'Sunucuya ulaşılamadı. Tekrar dene.'; }
+  $('go').disabled = false;
+};
+$('out').onclick = async () => { await api('logout', {}); load(); };
+load();
+</script>
 </body>
 </html>
