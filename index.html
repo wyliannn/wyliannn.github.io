@@ -31,3 +31,6 @@ addEventListener("resize",size);addEventListener("pointermove",function(e){mx=e.
 (function draw(){x.clearRect(0,0,v.width,v.height);P.forEach(function(p,i){p[0]=(p[0]+p[2]+v.width)%v.width;p[1]=(p[1]+p[3]+v.height)%v.height;x.fillStyle="#5eead4";x.fillRect(p[0],p[1],2,2);
 P.slice(i+1).concat([[mx,my]]).forEach(function(q){var l=Math.hypot(p[0]-q[0],p[1]-q[1]);if(l<130){x.strokeStyle="rgba(167,139,250,"+(1-l/130)*.35+")";x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1]);x.stroke()}})});requestAnimationFrame(draw)})()}
 </script></body></html>
+<link rel="stylesheet" href="css/style.css">
+...
+<script src="js/app.js"></script>
