@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>wyliannn — developer</title><meta name="description" content="Software projects by wyliannn">
+<style>
+:root{--bg:#090b10;--fg:#eef1f7;--mut:#9aa3b5;--card:#12161fcc;--line:#262d3d;--a:#5eead4;--b:#a78bfa;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,sans-serif;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}main{max-width:860px;margin:auto;padding:0 20px 60px}
+header{min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+h1{font-size:clamp(3rem,13vw,6.5rem);line-height:1;margin:0;letter-spacing:-.03em;background:linear-gradient(90deg,var(--a),var(--b),var(--a));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite,up .8s both}
+@keyframes shine{to{background-position:200%}}@keyframes up{from{opacity:0;transform:translateY(30px)}}
+.t{font:1.2rem ui-monospace,Consolas,monospace;color:var(--mut);min-height:2em}.t b{color:var(--a);animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.btn{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:12px 24px;color:var(--fg);text-decoration:none;margin:6px 8px 6px 0;transition:.25s}.btn:hover,.btn:focus-visible{border-color:var(--a);transform:translateY(-3px);box-shadow:0 8px 24px #5eead433}
+h2{margin:48px 0 16px}.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:transform .2s,border-color .2s}.c:hover{border-color:var(--b)}.c a{color:var(--a)}
+.tag{display:inline-block;font-size:.8rem;border:1px solid var(--line);border-radius:6px;padding:1px 8px;margin-right:4px;color:var(--mut)}
+.r{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .7s}.r.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}}
+</style></head><body><canvas id="v"></canvas><main>
+<header><h1>wyliannn</h1><p class="t"><span id="t">I build software.</span><b>▌</b></p><div><a class="btn" href="#projects">Projects</a><a class="btn" href="https://github.com/wyliannn">GitHub</a></div></header>
+<section id="projects"><h2>Projects</h2><div class="g">
+<article class="c r"><h3>Randiez</h3><p>A software project with its own website. Client apps for Android, macOS and Windows are planned.</p><span class="tag">Web</span><span class="tag">Apps</span><p><a href="https://randiez.qd.je">Visit site →</a></p></article>
+<article class="c r"><h3>Metro Makinisti</h3><p>Open-source 3D train driving project inspired by the Istanbul metro, with custom shaders.</p><span class="tag">Godot</span><span class="tag">GDScript</span><p><a href="https://github.com/wyliannn/metro-makinisti">Source code →</a></p></article>
+</div></section>
+<section class="r"><h2>Contact</h2><p>Find me on <a class="btn" href="https://github.com/wyliannn">GitHub</a></p></section>
+</main><script>
+var calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var io=new IntersectionObserver(function(a){a.forEach(function(e){if(e.isIntersecting)e.target.classList.add("on")})});document.querySelectorAll(".r").forEach(function(e){io.observe(e)});
+if(!calm){var W=["I build software.","I make apps.","I create websites.","I experiment with Godot."],w=0,n=0,d=1,t=document.getElementById("t");
+(function type(){n+=d;t.textContent=W[w].slice(0,n);var s=d>0?80:35;if(n==W[w].length){d=-1;s=1600}else if(!n){d=1;w=(w+1)%W.length}setTimeout(type,s)})();
+var v=document.getElementById("v"),x=v.getContext("2d"),P=[],mx=-999,my=-999;
+function size(){v.width=innerWidth;v.height=innerHeight;P=[];for(var i=0;i<Math.min(80,innerWidth/14);i++)P.push([Math.random()*v.width,Math.random()*v.height,Math.random()*.5-.25,Math.random()*.5-.25])}
+addEventListener("resize",size);addEventListener("pointermove",function(e){mx=e.clientX;my=e.clientY});size();
+(function draw(){x.clearRect(0,0,v.width,v.height);P.forEach(function(p,i){p[0]=(p[0]+p[2]+v.width)%v.width;p[1]=(p[1]+p[3]+v.height)%v.height;x.fillStyle="#5eead4";x.fillRect(p[0],p[1],2,2);
+P.slice(i+1).concat([[mx,my]]).forEach(function(q){var l=Math.hypot(p[0]-q[0],p[1]-q[1]);if(l<130){x.strokeStyle="rgba(167,139,250,"+(1-l/130)*.35+")";x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1]);x.stroke()}})});requestAnimationFrame(draw)})()}
+</script></body></html>
